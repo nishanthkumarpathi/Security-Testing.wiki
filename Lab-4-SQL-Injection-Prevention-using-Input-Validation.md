@@ -1,4 +1,4 @@
-### Lab 4 SQL Injection Prevention using Input Validation
+### Lab 4.1 SQL Injection Prevention using Input Validation
 
 **Step 1:**
 
@@ -30,3 +30,11 @@ Now Lets Try with SQLmap and try exploting it.
 ```
 http://localhost:8080/JavaVulnerableLab/vulnerability/forumposts.jsp?postid=1
 ```
+
+### Lab 4.2 SQL Injection Preventio for Boolean Based
+
+```
+sqlmap -u http://localhost:8080/JavaVulnerableLab/vulnerability/forumposts.jsp?postid=1
+```
+
+It will throw an Error in the Screen, making it to fail
