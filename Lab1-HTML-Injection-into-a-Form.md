@@ -1,4 +1,4 @@
-### Lab1
+### Lab1: HTML Injection into a Form
 
 **Step 1: Visit the Below URL**
 
@@ -11,7 +11,9 @@ Title : About Hacking
 
 Message : 
 
-`<h1 style="color:red"> Testing </h1>`
+```html
+<h1 style="color:red"> Testing </h1>
+```
 
 
 **Step 3: Understand the Below Two files**
@@ -23,12 +25,14 @@ Message :
 
 Selecting the Post from the Database
 
-```rs=stmt.executeQuery("select * from posts where postid="+postid);```
+```java
+rs=stmt.executeQuery("select * from posts where postid="+postid);
+```
 
 
 Displaying them With out any Validation
 
-```
+```java
 if(rs != null && rs.next())
               {
                 out.print("<b style='font-size:22px'>Title:"+rs.getString("title")+"</b>"); 
