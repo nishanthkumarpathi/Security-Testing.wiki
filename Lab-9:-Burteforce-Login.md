@@ -25,3 +25,9 @@
 Click on Intruder from the Top Header Menu and then Click on **Start Attack**
 
 ![](https://raw.githubusercontent.com/nishanthkumarpathi/Security-Testing/master/Screeshot_000516.jpg)
+
+**Step 7:**
+
+You should be able to see the "Lenght" and if you observe its "306"
+
+![](https://raw.githubusercontent.com/nishanthkumarpathi/Security-Testing/master/Screeshot_000517.jpg)
