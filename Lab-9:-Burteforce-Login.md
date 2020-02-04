@@ -23,3 +23,5 @@
 **Step 6:**
 
 Click on Intruder from the Top Header Menu and then Click on **Start Attack**
+
+![](https://raw.githubusercontent.com/nishanthkumarpathi/Security-Testing/master/Screeshot_000516.jpg)
