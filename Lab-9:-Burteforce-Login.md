@@ -14,12 +14,12 @@
 
 **Step 4:**
 
-
+![Insert Burteforce Payloads](https://raw.githubusercontent.com/nishanthkumarpathi/Security-Testing/master/Screeshot_000514.jpg)
 
 **Step 5:**
 
-
+![Insert the Payload File](https://raw.githubusercontent.com/nishanthkumarpathi/Security-Testing/master/Screeshot_000515.jpg)
 
 **Step 6:**
 
-
+Click on Intruder from the Top Header Menu and then Click on **Start Attack**
